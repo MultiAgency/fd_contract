@@ -11,4 +11,3 @@ codegen-units = 1
 opt-level = "z"
 lto = true
 panic = "abort"
-overflow-checks = true
